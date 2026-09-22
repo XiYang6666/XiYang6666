@@ -9,7 +9,7 @@
 [PGP public key](https://github.com/xiyang6666.gpg)
 
 [![个人主页](https://img.shields.io/badge/Homepage-xiyang6666.top-2B7489?style=flat-square&logo=nuxt)](https://www.xiyang6666.top)
-[![技术博客](https://img.shields.io/badge/Blog-blog.xiyang6666.top-2B7489?style=flat-square&logo=hexo)](https://blog.xiyang6666.top)
+[![技术博客](https://img.shields.io/badge/Blog-blog.xiyang6666.top-2B7489?style=flat-square&logo=astro)](https://blog.xiyang6666.top)
 [![粉丝站](https://img.shields.io/badge/Fansite-shirosakihana.moe-2B7489?style=flat-square&logo=nuxt)](https://shirosakihana.moe)
 [![镜像站](https://img.shields.io/badge/Mirror-mirror.shirosakihana.moe-2B7489?style=flat-square&logo=nuxt)](https://mirror.shirosakihana.moe)
 
