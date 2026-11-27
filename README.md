@@ -1,22 +1,22 @@
-## 👋 你好，我是 XiYang6666 / HanaTaka2137
+## 👋 Hi there! I'm XiYang6666 / HanaTaka2137
 
-🎓 一名普通的高中生 | 🐍 Python 新手 | ⚡ Minecraft 插件开发小白
+18 y.o / Ordinary college student / Majoring in Artificial Intelligence
 
-<del>《天使降临到了我身边》忠实粉丝 | 小花厨 <del>
+<del>*Wataten!* enjoyer / Hana Shirosaki enjoyer</del>
 
-[头像来源](https://www.pixiv.net/artworks/74040597)
+[Avatar source](https://www.pixiv.net/artworks/74040597)
 
 [PGP public key](https://github.com/xiyang6666.gpg)
 
-[![个人主页](https://img.shields.io/badge/Homepage-xiyang6666.top-2B7489?style=flat-square&logo=nuxt)](https://www.xiyang6666.top)
-[![技术博客](https://img.shields.io/badge/Blog-blog.xiyang6666.top-2B7489?style=flat-square&logo=astro)](https://blog.xiyang6666.top)
-[![粉丝站](https://img.shields.io/badge/Fansite-shirosakihana.moe-2B7489?style=flat-square&logo=nuxt)](https://shirosakihana.moe)
-[![镜像站](https://img.shields.io/badge/Mirror-mirror.shirosakihana.moe-2B7489?style=flat-square&logo=nuxt)](https://mirror.shirosakihana.moe)
+[![Homepage](https://img.shields.io/badge/Homepage-xiyang6666.top-2B7489?style=flat-square&logo=nuxt)](https://www.xiyang6666.top)
+[![Blog](https://img.shields.io/badge/Blog-blog.xiyang6666.top-2B7489?style=flat-square&logo=astro)](https://blog.xiyang6666.top)
+[![Fansite](https://img.shields.io/badge/Fansite-shirosakihana.moe-2B7489?style=flat-square&logo=nuxt)](https://shirosakihana.moe)
+[![Mirror](https://img.shields.io/badge/Mirror-mirror.shirosakihana.moe-2B7489?style=flat-square&logo=nuxt)](https://mirror.shirosakihana.moe)
 
 [![GitHub](https://img.shields.io/github/followers/XiYang6666?label=Follow%20Me&style=social)](https://github.com/XiYang6666)
 [![wakatime](https://wakatime.com/badge/user/7404855f-ae61-4ff6-9fd5-68ffcd98424d.svg?style=flat-square)](https://wakatime.com/@7404855f-ae61-4ff6-9fd5-68ffcd98424d)
 
-## 统计
+## GitHub & Coding Stats
 
 <table>
   <tr>
@@ -42,6 +42,6 @@
   </tr>
 </table>
 
-## 主页访问量
+## Visit Statistics
 
 ![:name](https://count.getloli.com/@:xiyang6666)
