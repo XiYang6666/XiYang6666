@@ -2,7 +2,7 @@
 
 18 y.o / Ordinary college student / Majoring in Artificial Intelligence
 
-<del>*Wataten!* enjoyer / Hana Shirosaki fun</del>
+<del>*Wataten!* enjoyer / Hana Shirosaki fan</del>
 
 [Avatar source](https://www.pixiv.net/artworks/74040597)
 
