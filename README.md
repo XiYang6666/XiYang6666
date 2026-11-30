@@ -1,6 +1,6 @@
 ## 👋 Hi there! I'm XiYang6666 / HanaTaka2137
 
-18 y.o / Ordinary college student / Majoring in Artificial Intelligence
+18 y/o / Ordinary college student / Majoring in Artificial Intelligence
 
 <del>*Wataten!* enjoyer / Hana Shirosaki fan</del>
 
